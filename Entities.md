@@ -10,7 +10,10 @@ Bill of Materials is about the manipulation and production of different entities
 
 * **protocol**: _(also known as modus operandi)_
 
+* **reflect**: [REDACTED] (archives have been destroyed but reflects seem to have a relationship with artifact RTF-001)
+
 * **sandbox**: A sandbox is a confined place (as in time and space) where artifacts (and/or operators) are tested with different protocols. A sandbox can be open to the public during rare occasions. 
 
 * **transmission**:
+
 * **scripted transmission**:
