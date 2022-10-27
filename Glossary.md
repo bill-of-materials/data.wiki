@@ -1,6 +1,4 @@
-# glossary
-
-## entities
+# entities
 
 Bill of Materials is about the manipulation and production of different entities.
 
