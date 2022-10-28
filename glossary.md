@@ -6,9 +6,9 @@ _Bill of Materials_ experiments are focused on studying different entities. If y
 
 * **operator**: Generally speaking, an operator is a human being. Some sandboxes may be opened to other kind of operators (animals, plants, `[REDACTED]`...)
 
-* **protocol**: _(also known as modus operandi or operations)_
-
 * **sandbox**: A sandbox is a confined place (as in time and space) where artifacts (and/or operators) are tested with different protocols. A sandbox can be open to the public during rare occasions, where the public can also be tested or take part in the experiment.
+
+* **protocol**: _(also known as **modus operandi** or **operations**)_ A protocol is a set of actions an operator conducts on one artifact, during the setup, initialization, run or ending of an act, most of the time inside a sandbox. According to the situation and the artifacts, the actions involved in a protocol can be performed in order, randomly or concern multiple artifacts at the same time. Sometimes, the operator can chose to call external help to perform its operations.
 
 * **transmission**: The input and/or output of an artifact. Transmissions are commonly defined by humans as a sound, music, a noise, a melody, an image, a video, a feeling and may be experienced by human beings. Transmissions have generally speaking high entropy but the entropy may be reduced. In those situations we speak of **scripted transmissions**, where the protocol is clearly defined or the artifact configured to have a predictable output.
 
