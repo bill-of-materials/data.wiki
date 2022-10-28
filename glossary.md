@@ -1,4 +1,4 @@
-# entities
+## entities
 
 _Bill of Materials_ experiments are focused on studying different entities. If you were to attend to a public or private gathering near or inside a sandbox of _Bill of Materials_, it is recommended you study the concepts behind each entity in order to get a better general understanding of what you will see and know what to expect. 
 
