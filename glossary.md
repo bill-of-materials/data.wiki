@@ -8,8 +8,8 @@ _Bill of Materials_ experiments are focused on studying different entities. If y
 
 * **protocol**: _(also known as modus operandi or operations)_
 
-* **reflect**: Reflects are a special kind of transmissions. They are produced in a different space and where  `[REDACTED]`   _(archives have been destroyed but it seems to have a relationship with artifact `RTF-001`)_
-
 * **sandbox**: A sandbox is a confined place (as in time and space) where artifacts (and/or operators) are tested with different protocols. A sandbox can be open to the public during rare occasions. 
 
 * **transmission**: The input and/or output of an artifact. Transmissions are commonly defined by humans as a sound, music, a noise, a melody, an image, a video, a feeling and may be experienced by human beings. Transmissions have generally speaking high entropy but the entropy may be reduced. In those situations we speak of **scripted transmissions**, where the protocol is clearly defined or artifact configured to have a predictable output 
+
+* **reflect**: Reflects are a special kind of transmissions. They are produced in a different space and where  `[REDACTED]`   _(archives have been destroyed but it seems to have a relationship with artifact `RTF-001`)_
