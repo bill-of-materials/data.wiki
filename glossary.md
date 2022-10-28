@@ -4,11 +4,11 @@ _Bill of Materials_ experiments are focused on studying different entities. If y
 
 * **artifact**: An artifact is an object or a small installation with the ability to produce or transform transmissions. It can be active, passive, inert, animated, interactive. Each artifact has its own protocol, some of them need an operator for direct / indirect stimulation. Artifacts are meticulously indexed and defined in the data repository. This index is a 3 digit number, prefixed by `RTF-`. In some sandboxes they are prefixed with `fig.`.
 
-* **operator**: Generally speaking, an operator is a human being. Some sandboxes may be opened to other kind of operators (animals, plans, [REDACTED]...)
+* **operator**: Generally speaking, an operator is a human being. Some sandboxes may be opened to other kind of operators (animals, plans, `[REDACTED]`...)
 
 * **protocol**: _(also known as modus operandi or operations)_
 
-* **reflect**: Reflects are a special kind of transmissions. They are produced in a different space and where  [REDACTED]   _(archives have been destroyed but it seems to have a relationship with artifact RTF-001)_
+* **reflect**: Reflects are a special kind of transmissions. They are produced in a different space and where  `[REDACTED]`   _(archives have been destroyed but it seems to have a relationship with artifact `RTF-001`)_
 
 * **sandbox**: A sandbox is a confined place (as in time and space) where artifacts (and/or operators) are tested with different protocols. A sandbox can be open to the public during rare occasions. 
 
