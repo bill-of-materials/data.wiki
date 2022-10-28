@@ -1,14 +1,14 @@
 # entities
 
-Bill of Materials experiments are focused on different entities. If you were to attend to a public or private gathering near or inside a sandbox, it is recommended you study the concepts behind each entities to get a better understanding of what to expect. 
+_Bill of Materials_ experiments are focused on studying different entities. If you were to attend to a public or private gathering near or inside a sandbox of _Bill of Materials_, it is recommended you study the concepts behind each entity in order to get a better general understanding of what you will see and know what to expect. 
 
-* **artifact**: An artifact is an object with the ability to produce or transform transmissions. Each artifact has its own protocol, some of them need an operator for direct / indirect stimulation. Artifacts are indexed and defined in the data repository.
+* **artifact**: An artifact is an object or a small installation with the ability to produce or transform transmissions. It can be active, passive, inert, animated, interactive. Each artifact has its own protocol, some of them need an operator for direct / indirect stimulation. Artifacts are meticulously indexed and defined in the data repository. This index is a 3 digit number, prefixed by `RTF-`. In some sandboxes they are prefixed with `fig.`.
 
-* **operator**: Generally speaking, an operator is a human being. Some sandboxes may be opened to other kind of operators (animals, [REDACTED]...)
+* **operator**: Generally speaking, an operator is a human being. Some sandboxes may be opened to other kind of operators (animals, plans, [REDACTED]...)
 
 * **protocol**: _(also known as modus operandi or operations)_
 
-* **reflect**: Reflects are special kinds of transmissions. They work in a different [REDACTED] and [ _(archives have been destroyed but reflects seem to have a relationship with artifact RTF-001)_
+* **reflect**: Reflects are a special kind of transmissions. They are produced in a different space and where  [REDACTED]   _(archives have been destroyed but it seems to have a relationship with artifact RTF-001)_
 
 * **sandbox**: A sandbox is a confined place (as in time and space) where artifacts (and/or operators) are tested with different protocols. A sandbox can be open to the public during rare occasions. 
 
