@@ -4,7 +4,7 @@ _Bill of Materials_ experiments are focused on studying different entities. If y
 
 ### artifact
 
-An artifact is an object or a small installation with the ability to produce or transform transmissions. It can be active, passive, inert, animated, interactive. Each artifact has its own protocol, some of them need an operator for direct / indirect stimulation. Most artifacts are standalone but some of them can produce interesting results when combined one with another, which is a predominant part of the conducted experiments in _Bill of Materials_. Artifacts are meticulously indexed and defined in the data repository. This index is a 3 digit number, prefixed by `RTF-`. In some sandboxes they are prefixed with `fig.`.
+An artifact is an object or a small installation with the ability to produce or transform transmissions. It can be active, passive, inert, animated, interactive. Each artifact has its own protocol, some of them need an operator for direct / indirect stimulation. Most artifacts are standalone but some of them can produce interesting results when combined one with another, which is a predominant part of the conducted experiments in _Bill of Materials_. Artifacts are meticulously indexed and defined in the data repository. This index is a 4 digit number, prefixed by `RTF-`. In some sandboxes they are prefixed with `fig.`.
 
 ### operator
 
@@ -24,4 +24,4 @@ The input and/or output of an artifact. Transmissions are commonly defined by hu
 
 ### reflect
 
-Reflects are a special kind of transmissions. They are produced in a different space and where  `[REDACTED]`   _(archives have been destroyed but it seems to have a relationship with artifact `RTF-001`)_
+Reflects are a special kind of transmissions. They are produced in a different space and where  `[REDACTED]`   _(archives have been destroyed but it seems to have a relationship with artifact `RTF-0001`)_
